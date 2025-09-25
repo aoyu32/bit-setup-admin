@@ -1,0 +1,44 @@
+
+// ======================
+// 主题颜色变量（蓝色系）
+// ======================
+
+// 主色系（蓝色）
+@use "sass:color";
+
+// 主色系（使用指定的 HSL 蓝色）
+$theme-primary: hsl(212, 79%, 69%); // 指定的主蓝色
+$theme-primary-light: color.adjust($theme-primary, $lightness: 10%); // 浅蓝色
+$theme-primary-dark: color.adjust($theme-primary, $lightness: -10%); // 深蓝色
+
+// 次色系（互补的蓝绿色）
+$theme-secondary: hsl(187, 79%, 69%); // 蓝绿色
+$theme-secondary-light: color.adjust($theme-secondary, $lightness: 10%);
+$theme-secondary-dark: color.adjust($theme-secondary, $lightness: -10%);
+
+// ======================
+// 以下所有变量保持原样
+// ======================
+
+$color-light: #ffffff;
+$color-dark: #000000;
+$color-gray: #333333;
+
+// 阴影颜色
+$color-shadow: rgba(0, 0, 0, 0.1); // 默认阴影（浅）
+$color-shadow-dark: rgba(0, 0, 0, 0.2); // 深阴影
+$color-shadow-light: rgba(0, 0, 0, 0.05); // 浅阴影
+
+// 白色阴影（用于深色背景）
+$color-shadow-white: rgba(255, 255, 255, 0.1);
+$color-shadow-white-dark: rgba(255, 255, 255, 0.2);
+
+// 阴影预设
+$shadow-sm: 0 1px 2px $color-shadow-light; // 小阴影
+$shadow-md: 0 4px 6px $color-shadow; // 中阴影
+$shadow-lg: 0 10px 15px $color-shadow-dark; // 大阴影
+$shadow-xl: 0 20px 25px $color-shadow-dark; // 超大阴影
+
+// 白色阴影预设
+$shadow-white-sm: 0 1px 2px $color-shadow-white;
+$shadow-white-md: 0 4px 6px $color-shadow-white-dark;
